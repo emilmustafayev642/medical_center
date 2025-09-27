@@ -1,0 +1,149 @@
+.button_1 {
+    transition: transform 0.5s ease; 
+    background-color: #FF0000;
+    margin-left: 200px;
+    border-radius: 5px;
+    padding: 8px 26px;
+    cursor: pointer;
+    color: white;
+    border: none;       
+}
+
+.button_1:hover {
+    transform: translateY(-15px);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 30px;   
+}
+
+.nav-link {
+    margin-left: 20px !important;
+    transition: 0.5s !important; 
+    color: grey !important;
+    font-size: 20px;  
+    font-weight: 500;    
+}
+
+.nav-link:hover {
+    color: #099AA7 !important;
+}
+
+.button_N2_dropdown {
+    background-color: transparent;
+    border: none;
+    color: grey;
+    font-weight: 500;   
+    margin-top: 10px;
+    margin-left: 5px;   
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.button_first_navbar {
+    color: white;
+    background: #099AA7;
+    font-size: 14px;
+    padding: 8px 26px;
+    margin: 0;
+    border-radius: 4px;
+    transition: 0.3s;
+    border: none;
+}
+
+
+.img_doctor_1 {
+    border-radius: 20px;
+    width: 500px;
+    margin-top: 100px;
+    margin-left: 100px;
+    transform: rotate(-2deg);
+    transition: transform 0.5s ease;
+    box-shadow: 
+    0 0 30px rgba(9, 154, 167, 0.3),  
+    0 0 60px rgba(9, 154, 167, 0.2),   
+    0 0 90px rgba(9, 154, 167, 0.1); 
+}
+
+.img_doctor_1:hover {
+    cursor: pointer;
+    transform: rotate(0deg);
+    animation: tiltAnimation 1s forwards;
+}
+
+.div_col_md_N1 {
+    position: absolute;
+    top: 120px;       
+    left: 100px;     
+    width: 260px;    
+    height: 110px;     
+    background: white; 
+    color: black;     
+    padding: 10px;    
+    border-radius: 20px;  
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    border: 1px #099AA7 ;
+    display: flex;
+    align-items: center;
+}
+
+.tyu {
+     color: #099AA7;
+    border: 20px #E6F4F6 solid;
+    border-radius: 15px;
+    background-color: #E6F4F6;
+    font-size: xx-large;
+}
+
+
+
+.div_col_md_N2 {
+    position: absolute;
+    bottom: 20px;      
+    right: 40px;       
+    width: 270px;      
+    height: 110px;     
+    background: white; 
+    color: black;     
+    padding: 10px;    
+    border-radius: 20px;  
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+
+.button_N3_Trusted_Healthcare_Provider {
+  padding: 7px 20px;
+  border: none;
+  border-radius: 20px;
+  background-color: #099AA7;
+  color: white;
+  font-size: 18px;
+  margin-top: 70px;
+}
+
+.first_slide_fond_awesome {
+    color: #099AA7;
+    border: 30px #E6F4F6 solid;
+    border-radius: 20px;
+    background-color: #E6F4F6;
+    font-size: xx-large;
+}
+
+.h3_for_first_slide {
+    font-weight: bold;
+    margin-top: 20px; 
+    margin-left: 20px;
+}
+
+.p_for_first_slide {
+    color: grey;
+    margin-top: 60px;
+
+}
